@@ -1,15 +1,15 @@
 import streamlit as st
 import pandas as pd
-import cv2
-import mediapipe as mp
 import math
 import time
 import csv
 import os
 from datetime import datetime
 
-# Detect if running locally (with mouse/webcam access) or on Streamlit Cloud
+# Detect if running locally (with webcam & mouse access) or on Streamlit Cloud
 try:
+    import cv2
+    import mediapipe as mp
     import pyautogui
     pyautogui.FAILSAFE = False
     pyautogui.PAUSE = 0
