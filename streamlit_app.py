@@ -214,7 +214,7 @@ with tab_live:
                     d_im = math.hypot(mx - ix, my - iy)
 
                     def move_smooth(rx, ry):
-    global prev_x, prev_y
+                        global prev_x, prev_y
                         nx = max(0, min(screen_w, (rx - frame_red) * screen_w / (cam_w - 2 * frame_red)))
                         ny = max(0, min(screen_h, (ry - frame_red) * screen_h / (cam_h - 2 * frame_red)))
                         if abs(nx - prev_x) < deadzone and abs(ny - prev_y) < deadzone:
